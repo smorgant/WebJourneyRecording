@@ -1,0 +1,30 @@
+{
+  "name": "webjourneyrecorder",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "This Chrome/Firefox/Edge extension records user interactions (clicks, inputs, dropdowns, etc.) on web applications by injecting lightweight JavaScript/CSS.",
+  "main": "background.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "vite build",
+    "postbuild": "cp manifest.json dist/ && cp background.js dist/ && cp scripts/recorder-control.js dist/scripts/ && cp scripts/recorder-core.js dist/scripts/ && cp scripts/recorder.css dist/scripts/ && cp -R icons dist/ && cp -R modules dist/ && cp -R libs dist/ && cp -R popup/config dist/popup/ && cp -R popup/utils dist/popup/ && cp -R popup/context dist/popup/ && cp -R popup/component dist/popup/",
+    "dev": "vite dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@tailwindcss/vite": "^4.1.11",
+    "framer-motion": "^12.23.7",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-icons": "^5.5.0",
+    "tailwindcss": "^4.1.11"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "vite": "^6.3.5"
+  }
+}

@@ -1,0 +1,38 @@
+# Dependency directories
+node_modules/
+
+# Build output
+dist/
+*.zip
+
+# Backup files
+*.backup
+*.bak
+*.old
+*_old.*
+
+# IDE/editor files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Environment files
+.env*
+.env.local
+.env.development
+.env.production
+
+# Temporary files
+GITHUB_PAGES_SETUP.md
+*.tmp
+.cache/

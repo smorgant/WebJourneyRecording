@@ -1,0 +1,46 @@
+{
+    "manifest_version": 3,
+    "name": "Web Journey Recorder",
+    "description": "Records interactions and captures screenshots.",
+    "version": "1.0",
+    "icons": {
+        "16": "icons/icon.png",
+        "32": "icons/icon.png",
+        "48": "icons/icon.png",
+        "128": "icons/icon.png"
+    },
+    "action": {
+      "default_icon": {
+        "16": "icons/icon.png"
+      },
+      "default_title": "Web Journey Recorder"
+    },
+    "background": {
+      "service_worker": "background.js",
+      "type": "module"
+    },
+
+    "permissions": [
+      "storage",
+      "scripting",
+      "tabs",
+      "activeTab"
+    ],
+    "host_permissions": [
+      "<all_urls>"
+    ],
+    "optional_permissions": [
+      "downloads",
+      "system.display"
+    ],
+    "web_accessible_resources": [
+      {
+        "resources": [
+          "scripts/recorder-control.js",
+          "scripts/recorder-core.js",
+          "scripts/recorder.css"
+        ],
+        "matches": ["<all_urls>"]
+      }
+    ]
+}
