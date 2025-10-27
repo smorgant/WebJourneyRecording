@@ -14,94 +14,26 @@
   margin: -2px;
 }
 
-/* TODO: Commented out tooltip styles for future use
-.eggrec-hover-tooltip {
-  position: absolute;
-  top: -32px;
-  left: 0;
-  background: rgba(139, 92, 246, 0.95);
-  color: white;
-  padding: 4px 8px;
-  border-radius: 4px;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  font-size: 11px;
-  font-weight: 500;
-  white-space: nowrap;
-  pointer-events: none;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
-  backdrop-filter: blur(4px);
-}
-
-.eggrec-hover-tooltip::after {
-  content: '';
-  position: absolute;
-  top: 100%;
-  left: 8px;
-  border: 4px solid transparent;
-  border-top-color: rgba(139, 92, 246, 0.95);
-}
-*/
-
 /* Element type specific colors */
 .eggrec-hover-indicator[data-element-type="button"] {
   border-color: #10b981;
   box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.3), 0 4px 12px rgba(16, 185, 129, 0.2);
 }
 
-/* TODO: Commented out tooltip styles for future use
-.eggrec-hover-indicator[data-element-type="button"] + .eggrec-hover-tooltip {
-  background: rgba(16, 185, 129, 0.95);
-}
-
-.eggrec-hover-indicator[data-element-type="button"] + .eggrec-hover-tooltip::after {
-  border-top-color: rgba(16, 185, 129, 0.95);
-}
-*/
-
 .eggrec-hover-indicator[data-element-type="link"] {
   border-color: #3b82f6;
   box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.3), 0 4px 12px rgba(59, 130, 246, 0.2);
 }
-
-/* TODO: Commented out tooltip styles for future use
-.eggrec-hover-indicator[data-element-type="link"] + .eggrec-hover-tooltip {
-  background: rgba(59, 130, 246, 0.95);
-}
-
-.eggrec-hover-indicator[data-element-type="link"] + .eggrec-hover-tooltip::after {
-  border-top-color: rgba(59, 130, 246, 0.95);
-}
-*/
 
 .eggrec-hover-indicator[data-element-type="input"] {
   border-color: #f59e0b;
   box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.3), 0 4px 12px rgba(245, 158, 11, 0.2);
 }
 
-/* TODO: Commented out tooltip styles for future use
-.eggrec-hover-indicator[data-element-type="input"] + .eggrec-hover-tooltip {
-  background: rgba(245, 158, 11, 0.95);
-}
-
-.eggrec-hover-indicator[data-element-type="input"] + .eggrec-hover-tooltip::after {
-  border-top-color: rgba(245, 158, 11, 0.95);
-}
-*/
-
 .eggrec-hover-indicator[data-element-type="image"] {
   border-color: #ef4444;
   box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.3), 0 4px 12px rgba(239, 68, 68, 0.2);
 }
-
-/* TODO: Commented out tooltip styles for future use
-.eggrec-hover-indicator[data-element-type="image"] + .eggrec-hover-tooltip {
-  background: rgba(239, 68, 68, 0.95);
-}
-
-.eggrec-hover-indicator[data-element-type="image"] + .eggrec-hover-tooltip::after {
-  border-top-color: rgba(239, 68, 68, 0.95);
-}
-*/
 
 /* Dynamic positioning classes using CSS custom properties */
 .eggrec-indicator-positioned {
@@ -110,10 +42,3 @@
   left: var(--eggrec-left, 0) !important;
   top: var(--eggrec-top, 0) !important;
 }
-
-/* TODO: Commented out tooltip positioning for future use
-.eggrec-tooltip-positioned {
-  left: var(--eggrec-tooltip-left, 0) !important;
-  top: var(--eggrec-tooltip-top, 0) !important;
-}
-*/
